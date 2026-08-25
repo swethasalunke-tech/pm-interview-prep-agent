@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q01",
+    "text": "Tell me about a time you had to say no to a stakeholder. How did you handle the conversation and the relationship afterward?",
+    "category": "behavioral",
+    "level": "PM",
+    "applicable_companies": [],
+    "framework": "STAR"
+  },
+  {
+    "id": "q02",
+    "text": "Tell me about a time you disagreed with an engineering lead on product scope. What happened?",
+    "category": "behavioral",
+    "level": "SENIOR_PM",
+    "applicable_companies": [],
+    "framework": "STAR"
+  },
+  {
+    "id": "q03",
+    "text": "Describe a product launch you owned that failed to hit its goal. What did you learn and change afterward?",
+    "category": "behavioral",
+    "level": "PM",
+    "applicable_companies": [],
+    "framework": "STAR"
+  },
+  {
+    "id": "q04",
+    "text": "Give an example of a time you influenced a cross-functional decision without having direct authority over the people involved.",
+    "category": "behavioral",
+    "level": "SENIOR_PM",
+    "applicable_companies": ["Amazon"],
+    "framework": "STAR"
+  },
+  {
+    "id": "q05",
+    "text": "Tell me about a time you used data to change the direction your team was heading in.",
+    "category": "behavioral",
+    "level": "PM",
+    "applicable_companies": [],
+    "framework": "STAR"
+  },
+  {
+    "id": "q08",
+    "text": "How would you improve a mapping app for people who commute the same route every day?",
+    "category": "product_sense",
+    "level": "PM",
+    "applicable_companies": ["Google"],
+    "framework": "CIRCLES"
+  },
+  {
+    "id": "q09",
+    "text": "Design a product to help elderly users keep track of their medications.",
+    "category": "product_sense",
+    "level": "APM",
+    "applicable_companies": [],
+    "framework": "CIRCLES"
+  },
+  {
+    "id": "q10",
+    "text": "How would you improve an ephemeral-story feature for small business owners using it to market their products?",
+    "category": "product_sense",
+    "level": "PM",
+    "applicable_companies": ["Meta"],
+    "framework": "CIRCLES"
+  },
+  {
+    "id": "q11",
+    "text": "Pick a product you think is poorly designed and explain how you'd redesign it.",
+    "category": "product_sense",
+    "level": "APM",
+    "applicable_companies": [],
+    "framework": "CIRCLES"
+  },
+  {
+    "id": "q12",
+    "text": "How would you redesign the checkout experience on a large e-commerce site to reduce cart abandonment?",
+    "category": "product_sense",
+    "level": "PM",
+    "applicable_companies": ["Amazon"],
+    "framework": "CIRCLES"
+  },
+  {
+    "id": "q13",
+    "text": "How would you decide whether your company should enter a new international market?",
+    "category": "strategy",
+    "level": "SENIOR_PM",
+    "applicable_companies": [],
+    "framework": "none"
+  },
+  {
+    "id": "q14",
+    "text": "Should a workplace chat product add a native calendar app? Walk me through how you'd decide.",
+    "category": "strategy",
+    "level": "SENIOR_PM",
+    "applicable_companies": ["Microsoft"],
+    "framework": "none"
+  },
+  {
+    "id": "q15",
+    "text": "How would you evaluate whether to build or buy a payments capability for a checkout product?",
+    "category": "strategy",
+    "level": "SENIOR_PM",
+    "applicable_companies": ["Stripe"],
+    "framework": "none"
+  },
+  {
+    "id": "q16",
+    "text": "You're a Group PM and three internal teams all want to own a new AI feature area. How do you decide who owns what?",
+    "category": "strategy",
+    "level": "GROUP_PM",
+    "applicable_companies": [],
+    "framework": "none"
+  },
+  {
+    "id": "q17",
+    "text": "As a Director, how would you decide which of five product lines to sunset if the org needs to cut investment by 20%?",
+    "category": "strategy",
+    "level": "DIRECTOR",
+    "applicable_companies": [],
+    "framework": "none"
+  },
+  {
+    "id": "q18",
+    "text": "Walk me through how you'd prioritize a backlog with three P0 bugs and a major feature deadline landing the same week.",
+    "category": "execution",
+    "level": "PM",
+    "applicable_companies": [],
+    "framework": "none"
+  },
+  {
+    "id": "q19",
+    "text": "An engineering partner tells you a launch date is now at risk two days before ship. What do you do in the next 24 hours?",
+    "category": "execution",
+    "level": "PM",
+    "applicable_companies": [],
+    "framework": "none"
+  },
+  {
+    "id": "q20",
+    "text": "How would you run a cross-functional launch when design, engineering, and legal are each blocked at different points in the timeline?",
+    "category": "execution",
+    "level": "SENIOR_PM",
+    "applicable_companies": [],
+    "framework": "none"
+  },
+  {
+    "id": "q21",
+    "text": "What metrics would you use to measure whether a new onboarding flow is successful?",
+    "category": "metrics",
+    "level": "PM",
+    "applicable_companies": [],
+    "framework": "none"
+  },
+  {
+    "id": "q22",
+    "text": "A core engagement metric dropped 10% week over week. Walk me through how you'd investigate it.",
+    "category": "metrics",
+    "level": "SENIOR_PM",
+    "applicable_companies": [],
+    "framework": "none"
+  }
+]
